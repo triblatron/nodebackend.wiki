@@ -12,3 +12,4 @@ The evaluation of nodes will proceed thus:
 
 There may be an optimisation where we only copy the outputs that have changed but we will still need a virtual call to determine this.
 
+We need to finish benchmarking and choose a Port implementation that is performant enough without imposing limitations such as having to cast it to a concrete type to set its value.
